@@ -1,0 +1,32 @@
+{
+  "train": [
+    {
+      "subject_id": "t1_pn3_rf20",
+      "image": "Datasets\\BrainWeb\\brainweb_t1_pn3_rf20.nii.gz",
+      "label": "Datasets\\BrainWeb\\brainweb_crisp_gt.nii.gz",
+      "source": "synthetic_fallback"
+    },
+    {
+      "subject_id": "t1_pn5_rf20",
+      "image": "Datasets\\BrainWeb\\brainweb_t1_pn5_rf20.nii.gz",
+      "label": "Datasets\\BrainWeb\\brainweb_crisp_gt.nii.gz",
+      "source": "synthetic_fallback"
+    }
+  ],
+  "val": [
+    {
+      "subject_id": "t1_pn7_rf40",
+      "image": "Datasets\\BrainWeb\\brainweb_t1_pn7_rf40.nii.gz",
+      "label": "Datasets\\BrainWeb\\brainweb_crisp_gt.nii.gz",
+      "source": "synthetic_fallback"
+    }
+  ],
+  "test": [
+    {
+      "subject_id": "t1_pn9_rf40",
+      "image": "Datasets\\BrainWeb\\brainweb_t1_pn9_rf40.nii.gz",
+      "label": "Datasets\\BrainWeb\\brainweb_crisp_gt.nii.gz",
+      "source": "synthetic_fallback"
+    }
+  ]
+}

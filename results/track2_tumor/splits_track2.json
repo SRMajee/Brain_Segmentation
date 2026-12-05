@@ -1,0 +1,68 @@
+{
+  "train": [
+    {
+      "subject_id": "BraTS2021_01020",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01020\\BraTS2021_01020_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01020\\BraTS2021_01020_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01020\\BraTS2021_01020_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01020\\BraTS2021_01020_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01020\\BraTS2021_01020_seg.nii.gz"
+    },
+    {
+      "subject_id": "BraTS2021_01022",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01022\\BraTS2021_01022_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01022\\BraTS2021_01022_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01022\\BraTS2021_01022_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01022\\BraTS2021_01022_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01022\\BraTS2021_01022_seg.nii.gz"
+    },
+    {
+      "subject_id": "BraTS2021_01021",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01021\\BraTS2021_01021_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01021\\BraTS2021_01021_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01021\\BraTS2021_01021_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01021\\BraTS2021_01021_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01021\\BraTS2021_01021_seg.nii.gz"
+    }
+  ],
+  "val": [
+    {
+      "subject_id": "BraTS2021_01019",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01019\\BraTS2021_01019_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01019\\BraTS2021_01019_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01019\\BraTS2021_01019_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01019\\BraTS2021_01019_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01019\\BraTS2021_01019_seg.nii.gz"
+    }
+  ],
+  "test": [
+    {
+      "subject_id": "BraTS2021_01017",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01017\\BraTS2021_01017_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01017\\BraTS2021_01017_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01017\\BraTS2021_01017_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01017\\BraTS2021_01017_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01017\\BraTS2021_01017_seg.nii.gz"
+    },
+    {
+      "subject_id": "BraTS2021_01018",
+      "image": [
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01018\\BraTS2021_01018_t1.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01018\\BraTS2021_01018_t1ce.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01018\\BraTS2021_01018_t2.nii.gz",
+        "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01018\\BraTS2021_01018_flair.nii.gz"
+      ],
+      "label": "Datasets\\BraTS2021_Training_Data\\BraTS2021_Training_Data\\BraTS2021_01018\\BraTS2021_01018_seg.nii.gz"
+    }
+  ]
+}

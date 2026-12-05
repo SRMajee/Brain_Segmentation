@@ -1,0 +1,45 @@
+# Track 1: Whole-Brain Tissue Segmentation (Background, CSF, GM, WM, Fat)
+seed: 42
+data_dir: "Datasets/BrainWeb"
+output_dir: "results/track1_tissue"
+cache_dir: "results/cache/track1"
+
+num_classes: 5
+class_names: ["Background", "CSF", "GM", "WM", "Fat"]
+# BrainWeb raw phantom classes >= 5 (Muscle, Skin, Skull, etc.) are mapped to Background (0)
+extra_label_policy: "map_to_background"
+
+profiles:
+  local:
+    roi_size: [96, 96, 96]
+    init_filters: 16
+    batch_size: 1
+    grad_accum_steps: 4
+    sw_batch_size: 1
+    num_workers: 0
+    epochs: 5
+    lr: 1.0e-3
+    amp: true
+  lab:
+    roi_size: [128, 128, 128]
+    init_filters: 32
+    batch_size: 2
+    grad_accum_steps: 2
+    sw_batch_size: 4
+    num_workers: 4
+    epochs: 100
+    lr: 1.0e-3
+    amp: true
+
+fuzzy_clustering:
+  n_clusters: 5
+  m: 2.5
+  alpha: 0.5
+  max_iter: 15
+  tol: 1.0e-3
+  fmfcm:
+    p: 1.0
+    q: 2.0
+  fcmgsle:
+    p: 1.0
+    q: 3.0
