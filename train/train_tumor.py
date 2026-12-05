@@ -17,7 +17,7 @@ from models.segresnet_3d import build_segresnet_3d
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, default=Path("configs/track2_tumor.yaml"))
-    parser.add_argument("--profile", choices=["local", "lab"], default="local")
+    parser.add_argument("--profile", choices=["local", "lab", "kaggle"], default="local")
     parser.add_argument("--data_dir", type=Path, default=None)
     parser.add_argument("--output_dir", type=Path, default=None)
     parser.add_argument("--max_subjects", type=int, default=None)

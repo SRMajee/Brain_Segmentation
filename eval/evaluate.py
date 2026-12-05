@@ -105,7 +105,7 @@ def eval_track2_segresnet(cfg: dict, prof: dict, out_dir: Path, device: torch.de
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--profile", choices=["local", "lab"], default="local")
+    parser.add_argument("--profile", choices=["local", "lab", "kaggle"], default="local")
     parser.add_argument("--max_subjects", type=int, default=6)
     args = parser.parse_args()
 

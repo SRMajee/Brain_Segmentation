@@ -2,18 +2,18 @@
   {
     "track": "Track 1 (Tissue)",
     "model": "FMFCM",
-    "dsc": 0.1967,
-    "iou": 0.143,
-    "sa": 0.2782,
+    "dsc": 0.4631,
+    "iou": 0.3695,
+    "sa": 0.6928,
     "vpc": 0.4848,
     "vpe": 0.9012
   },
   {
     "track": "Track 1 (Tissue)",
     "model": "FCMGSLE",
-    "dsc": 0.1127,
-    "iou": 0.0727,
-    "sa": 0.25,
+    "dsc": 0.2186,
+    "iou": 0.1422,
+    "sa": 0.452,
     "vpc": 0.575,
     "vpe": 0.7987
   }

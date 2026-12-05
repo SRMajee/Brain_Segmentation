@@ -17,6 +17,8 @@ import yaml
 from monai.losses import DiceCELoss
 from monai.utils import set_determinism
 
+from scipy.optimize import linear_sum_assignment
+
 from data.datasets import build_dataloaders
 from eval.metrics import compute_multiclass_metrics
 from models.fuzzy_entropy_fcm import fuzzy_entropy_segment_3d
@@ -46,7 +48,18 @@ def run_fuzzy_baselines(cfg: dict, split_path: Path, out_dir: Path) -> list[dict
                 tol=fcfg["tol"],
                 mode=mode,
             )
-            metrics = compute_multiclass_metrics(pred, gt, cfg["num_classes"])
+            # Hungarian matching to align unsupervised cluster IDs to GT classes
+            n_cls = cfg["num_classes"]
+            cm = np.zeros((n_cls, n_cls), dtype=np.int64)
+            for c_pred in range(n_cls):
+                for c_gt in range(n_cls):
+                    cm[c_pred, c_gt] = int(np.sum((pred == c_pred) & (gt == c_gt)))
+            row_ind, col_ind = linear_sum_assignment(-cm)
+            remap = np.zeros(n_cls, dtype=np.int64)
+            for r, c in zip(row_ind, col_ind):
+                remap[r] = c
+            pred = remap[pred]
+            metrics = compute_multiclass_metrics(pred, gt, n_cls)
             dsc_all.append(np.mean(metrics["dsc"][1:]))  # mean over CSF, GM, WM, Fat
             iou_all.append(np.mean(metrics["iou"][1:]))
             sa_all.append(np.mean(metrics["sa"][1:]))
@@ -72,7 +85,7 @@ def run_fuzzy_baselines(cfg: dict, split_path: Path, out_dir: Path) -> list[dict
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, default=Path("configs/track1_tissue.yaml"))
-    parser.add_argument("--profile", choices=["local", "lab"], default="local")
+    parser.add_argument("--profile", choices=["local", "lab", "kaggle"], default="local")
     parser.add_argument("--data_dir", type=Path, default=None)
     parser.add_argument("--output_dir", type=Path, default=None)
     parser.add_argument("--max_subjects", type=int, default=None)

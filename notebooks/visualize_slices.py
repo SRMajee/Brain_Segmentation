@@ -60,7 +60,7 @@ def save_orthogonal_figure(
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--profile", choices=["local", "lab"], default="local")
+    parser.add_argument("--profile", choices=["local", "lab", "kaggle"], default="local")
     parser.add_argument("--max_subjects", type=int, default=6)
     args = parser.parse_args()
 
