@@ -1,3 +1,4 @@
 Datasets/*
 /.venv*.pth
 *.pth
+*.pt
